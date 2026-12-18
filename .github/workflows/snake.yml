@@ -17,10 +17,9 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: faisalkhan07
-          color-snake: "#E10600"
-          color-dots: "#161b22,#4a0000,#7a0000,#b00000,#e10600"
           outputs: |
             dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
